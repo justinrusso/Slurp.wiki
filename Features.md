@@ -4,7 +4,7 @@ Users can visit a business page to view the name, description, geographical info
 
 ## Reviews
 
-On the business page, reviews are shown. Authenticated users can leave a 1-5 star review of the business with a comment as well as delete reviews they have hamde.
+On the business page, reviews are shown. Authenticated users can leave a 1-5 star review of the business with a comment as well as delete reviews they have made.
 
 ## User Authentication
 
